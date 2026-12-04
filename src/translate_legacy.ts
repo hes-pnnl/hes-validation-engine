@@ -456,18 +456,6 @@ const errorPathToTmpKey = (building:HEScoreJSONSchema, path:string) => {
 }
 
 /**
- * Sections that translateHomeValues() leaves out entirely when none of their fields are filled in. The
- * "mandatory" error for a missing section is reported at the section's own path (e.g. /zone/zone_floor),
- * which has no field on the form or the Summary page, so the assessor never saw it. Report it on the
- * first instance's key fields instead, where it can be seen and fixed.
- */
-const MISSING_SECTION_KEYS: Record<string, string[]> = {
-    '/zone/zone_floor': ['floor_area_1', 'foundation_type_1'],
-    '/zone/zone_roof': ['roof_type_1', 'roof_area_1'],
-    '/systems/hvac': ['hvac_fraction_1', 'heating_type_1'],
-};
-
-/**
  * Maps new AJV errors to legacy errors
  * @param building 
  * @param errors 
@@ -486,11 +474,7 @@ export const translateErrors = (building:HEScoreJSONSchema, errors: ErrorMessage
     Object.keys(errors).forEach((path) => {
         const key = errorPathToTmpKey(building, path);
         const message = errors[path]?.map(m => m.message).join(' | ');
-        if(message === MANDATORY_MESSAGE && MISSING_SECTION_KEYS[path]) {
-            MISSING_SECTION_KEYS[path].forEach((sectionKey) => {
-                messages.mandatory[sectionKey] = message;
-            });
-        } else if(message === MANDATORY_MESSAGE) {
+        if(message === MANDATORY_MESSAGE) {
             messages.mandatory[key] = message;
         } else {
             messages.error[key] = message;
