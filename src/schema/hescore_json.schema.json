@@ -3683,7 +3683,10 @@
                                     }
                                 }
                             }
-                        }
+                        },
+                        "required": [
+                            "domestic_hot_water"
+                        ]
                     },
                     "then": {
                         "properties": {
@@ -3729,7 +3732,10 @@
                                     ]
                                 }
                             }
-                        }
+                        },
+                        "required": [
+                            "hvac"
+                        ]
                     },
                     "then": {
                         "properties": {
@@ -3801,7 +3807,10 @@
                                     ]
                                 }
                             }
-                        }
+                        },
+                        "required": [
+                            "hvac"
+                        ]
 
                     },
                     "then": {
@@ -3956,9 +3965,15 @@
                                     }
                                 }
                             }
-                        }
+                        },
+                        "required": [
+                            "zone_roof"
+                        ]
                     }
-                }
+                },
+                "required": [
+                    "zone"
+                ]
             },
             "then": {
                 "properties": {
@@ -4208,9 +4223,15 @@
                                     ]
                                 }
                             }
-                        }
+                        },
+                        "required": [
+                            "zone_roof"
+                        ]
                     }
-                }
+                },
+                "required": [
+                    "zone"
+                ]
             },
             "then": {
                 "properties": {
@@ -4246,9 +4267,15 @@
                                             ]
                                         }
                                     }
-                                }
+                                },
+                                "required": [
+                                    "zone_roof"
+                                ]
                             }
-                        }
+                        },
+                        "required": [
+                            "zone"
+                        ]
                     },
                     {
                         "properties": {
@@ -4266,9 +4293,15 @@
                                             ]
                                         }
                                     }
-                                }
+                                },
+                                "required": [
+                                    "zone_floor"
+                                ]
                             }
-                        }
+                        },
+                        "required": [
+                            "zone"
+                        ]
                     }
                 ]
             },
@@ -4307,9 +4340,15 @@
                                     ]
                                 }
                             }
-                        }
+                        },
+                        "required": [
+                            "zone_floor"
+                        ]
                     }
-                }
+                },
+                "required": [
+                    "zone"
+                ]
             },
             "then": {
                 "properties": {
@@ -4348,9 +4387,15 @@
                                     }
                                 }
                             }
-                        }
+                        },
+                        "required": [
+                            "zone_floor"
+                        ]
                     }
-                }
+                },
+                "required": [
+                    "zone"
+                ]
             },
             "then": {
                 "properties": {
@@ -4408,9 +4453,15 @@
                                     }
                                 }
                             }
-                        }
+                        },
+                        "required": [
+                            "zone_floor"
+                        ]
                     }
-                }
+                },
+                "required": [
+                    "zone"
+                ]
             },
             "then": {
                 "properties": {
@@ -4468,9 +4519,15 @@
                                     }
                                 }
                             }
-                        }
+                        },
+                        "required": [
+                            "zone_floor"
+                        ]
                     }
-                }
+                },
+                "required": [
+                    "zone"
+                ]
             },
             "then": {
                 "properties": {
@@ -4528,9 +4585,15 @@
                                     }
                                 }
                             }
-                        }
+                        },
+                        "required": [
+                            "zone_floor"
+                        ]
                     }
-                }
+                },
+                "required": [
+                    "zone"
+                ]
             },
             "then": {
                 "properties": {
@@ -4586,9 +4649,15 @@
                                     ]
                                 }
                             }
-                        }
+                        },
+                        "required": [
+                            "zone_floor"
+                        ]
                     }
-                }
+                },
+                "required": [
+                    "zone"
+                ]
             },
             "then": {
                 "properties": {
@@ -4635,9 +4704,15 @@
                                     ]
                                 }
                             }
-                        }
+                        },
+                        "required": [
+                            "hvac"
+                        ]
                     }
-                }
+                },
+                "required": [
+                    "systems"
+                ]
             },
             "then": {
                 "properties": {
